@@ -1,0 +1,47 @@
+@font-face {
+  font-family: 'trilhas';
+  src:  url('./fonts/trilhas.eot?ihefcl');
+  src:  url('./fonts/trilhas.eot?ihefcl#iefix') format('embedded-opentype'),
+    url('./fonts/trilhas.ttf?ihefcl') format('truetype'),
+    url('./fonts/trilhas.woff?ihefcl') format('woff'),
+    url('./fonts/trilhas.svg?ihefcl#trilhas') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="tri-"], [class*=" tri-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'trilhas' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tri-inclusao:before {
+  content: "\e904";
+  color: #fff;
+}
+.tri-acessibilidade:before {
+  content: "\e905";
+  color: #fff;
+}
+.tri-comunicacao:before {
+  content: "\e906";
+  color: #fff;
+}
+.tri-contraste:before {
+  content: "\e900";
+  color: #fff;
+}
+.tri-fonte:before {
+  content: "\e903";
+  color: #fff;
+}

@@ -1,0 +1,160 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+5main section article .conteudo table a {
+	font-weight: 400;
+}
+
+main section article .conteudo h3 {
+	color: #00304E;
+	margin-bottom: 24px;
+}
+
+main section article .conteudo figure figcaption {
+	text-align: center;
+    font-size: 1rem;
+}
+
+:root.dark-mode mark {
+	color: #FFFF00 !important;
+}
+
+.p-100 {
+	width: 100%;
+	
+	* {
+		width: 100% !important;
+	}
+}
+
+.p-60 {
+	width: 60%;
+	
+	* {
+		width: 100% !important;
+	}
+}
+
+.p-50 {
+	width: 50%;
+	
+	* {
+		width: 100% !important;
+	}
+}
+
+
+.p-40 {
+	width: 40%;
+	
+	* {
+		width: 100% !important;
+	}
+}
+
+.wp-block-table td {
+	border: none;
+}
+
+.wp-block-table tr {
+	box-shadow: 0px -20px 50px rgba(1, 130, 172, 0.1)
+}
+
+.wp-block-table tr:nth-child(2) {
+    box-shadow: unset;
+}
+
+/* aula 2 - deficiencia auditiva */
+.postid-98 .wp-block-table tr:nth-child(1) td:nth-child(1) {
+	width: 54%;
+}
+
+.postid-98 .wp-block-table tr:nth-child(1) td:nth-child(3) {
+	width: 24%;
+}
+
+.postid-98 .wp-block-table img {
+/* 	width: 350px !important; */
+}
+
+.postid-116 .wp-block-table tr {
+	box-shadow: unset !important;
+	border-bottom: 1px solid #CDCDCD;
+}
+
+.postid-116 .wp-block-table tr:nth-child(1) {
+	background-color: #CDCDCD;
+}
+
+.postid-116 .wp-block-table tr:nth-child(1) td:nth-child(1) {
+	border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.postid-116 .wp-block-table tr:nth-child(1) td:nth-child(2) {
+	border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* deficiencia auditiva - aula 6 */
+.postid-106 .wp-block-table tr {
+    box-shadow: 0px -20px 50px rgba(1, 130, 172, 0.15);
+}
+
+.postid-106 .wp-block-table tr:nth-child(1) {
+    box-shadow: unset;
+}
+
+.postid-106 .wp-block-table tr:nth-child(2) {
+    box-shadow: unset;
+}
+
+.postid-106 .wp-block-table tr td {
+    vertical-align: top;
+}
+
+.postid-106 .wp-block-table tr td:nth-child(1) {
+    vertical-align: middle;
+	width: 10%;
+}
+
+.postid-106 .wp-block-table tr td:nth-child(2) {
+	width: 14%;
+}
+
+@media(max-width: 1024px) {
+	.postid-106 .wp-block-table tr td:nth-child(2) {
+		display: none;
+	}
+}
+
+.postid-106 .wp-block-table tr td:nth-child(3) {
+	width: 36%;
+}
+
+.postid-106 .wp-block-table tr td:nth-child(4) {
+	width: 40%;
+}
+
+.postid-106 .wp-block-table tr:nth-child(1) td {
+    padding: 0 .5em 0 .5em;
+}
+
+.postid-106 .wp-block-table tr:nth-child(2) td {
+    padding: .5em .5em 32px .5em;
+}
+
+.img-100 {
+	* {
+		width: 100%;
+	}
+}
+
+.img-mx-auto {
+	display: flex;
+    flex-direction: column;
+	
+	* {
+		margin: 0 auto;
+	}
+}</style>
+<!-- end Simple Custom CSS and JS -->

@@ -1,0 +1,44 @@
+/* Faixa de logomarcas institucionais (index e créditos) */
+.logos-parceiros {
+  margin: 48px 0 8px;
+  padding: 28px 24px;
+  background: #fff;            /* fundo sempre branco: logos coloridas/pretas mantêm contraste também no modo alto contraste */
+  border-top: 1px solid #e3e8ec;
+  border-radius: 12px;
+}
+.logos-parceiros__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px 26px;
+}
+.logos-parceiros__lista li { margin: 0; padding: 0; }
+.logos-parceiros__lista img {
+  display: block;
+  height: 52px;
+  width: auto !important;      /* neutraliza regras globais de largura em .conteudo img */
+  max-width: 200px;
+  object-fit: contain;
+}
+@media (max-width: 576px) {
+  .logos-parceiros__lista { gap: 20px 28px; }
+  .logos-parceiros__lista img { height: 40px; max-width: 150px; }
+}
+:root.dark-mode .logos-parceiros { border: 2px solid #fff; }
+
+/* Ajuste óptico individual (logos têm proporções muito diferentes) */
+.logos-parceiros__lista img { max-width: 240px; }
+.logo-icict img      { height: 40px; }
+.logo-fiocruz img    { height: 42px; }
+.logo-campus img     { height: 60px; }
+.logo-sus img        { height: 50px; }
+.logo-ministerio img { height: 58px; }
+@media (max-width: 576px) {
+  .logo-icict img, .logo-fiocruz img { height: 32px; }
+  .logo-campus img, .logo-ministerio img { height: 46px; }
+  .logo-sus img { height: 38px; }
+}
